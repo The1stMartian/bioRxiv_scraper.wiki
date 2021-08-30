@@ -38,9 +38,10 @@ Likewise the top papers of all time is also quite informative. Below is a short 
 
 ![](https://github.com/The1stMartian/bioRxiv_scraper/blob/main/pix/TopPapersAll_Excerpt.png)
 
-Final thoughts: Overall, this exercise has been informative about a number of trends across biological disciplines. The broad adoption preprint servers is only increasing over time and in the case of bioRxiv, the most common submission by far, is in the field of neuroscience. By compiling the number of paper views and Tweets, the app was able to identify some of the most significant papers in each field in an ongoing basis, providing scientists with a tool for keeping track of a variety of fields.
+## Final Thoughts 
+Overall, this exercise has been informative about a number of trends across biological disciplines. The broad adoption preprint servers is only increasing over time and in the case of bioRxiv, the most common submission by far, is in the field of neuroscience. By compiling the number of paper views and Tweets, the app was able to identify some of the most significant papers in each field in an ongoing basis, providing scientists with a tool for keeping track of a variety of fields.
 
-Technical methodologies and statistical analyses:
+## Technical methodologies and statistical analyses:
 
 The bioRxiv scraper can be [downoladed](https://github.com/The1stMartian/bioRxiv_scraper) from github.
 
